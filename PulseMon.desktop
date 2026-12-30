@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=PulseMon
+Comment=System, GPU & Memory Monitor
+Exec=bash -c 'exec "$(dirname "$0")/run.sh"' %k
+Icon=pulsemon
+Terminal=false
+Categories=System;Monitor;Utility;
+StartupWMClass=PulseMon
